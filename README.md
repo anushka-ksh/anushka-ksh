@@ -13,7 +13,7 @@
 
 🌟 *About Me*
 
-- 🎓 **Final Year B.Tech CSE Student** @ Vellore Institute of Technology (2022-2026) | CGPA: 8.61
+- 🎓 **Fresh graduate, B.Tech CSE** @ Vellore Institute of Technology (2022-2026) | CGPA: 8.69
 - 💻 **Java Full Stack Developer** with strong expertise in the **Spring Boot** ecosystem and **React**.
 - ☁️ Experienced in deploying scalable applications using **AWS**.
 - 🗣 Fluent in English, Hindi, and Marathi.
